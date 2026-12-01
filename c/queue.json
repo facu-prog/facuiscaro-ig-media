@@ -584,8 +584,11 @@
     "files": [
       "s-20261201-1-post.jpg"
     ],
-    "status": "approved",
-    "notes": "Historia de la mañana: el post 20 sale a las 19:00; si se publica antes, el CTA dice 'está en el perfil'. Mismo esquema que semanas anteriores."
+    "status": "published",
+    "notes": "Historia de la mañana: el post 20 sale a las 19:00; si se publica antes, el CTA dice 'está en el perfil'. Mismo esquema que semanas anteriores.",
+    "media_id": "18159559261535271",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4042558749777336700",
+    "published_at": "2026-12-01T10:09:41-03:00"
   },
   {
     "id": "20-frases-emprender",
