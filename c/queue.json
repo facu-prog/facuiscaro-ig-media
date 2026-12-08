@@ -1,754 +1,757 @@
 [
- {
-  "id": "s-20261020-1-lanzamiento",
-  "type": "story",
-  "date": "2026-10-20T07:30:00-03:00",
-  "files": [
-   "s-20261020-1-lanzamiento.jpg"
-  ],
-  "status": "published",
-  "media_id": "18248065060313005",
-  "published_at": "2026-10-20T07:28:00-03:00"
- },
- {
-  "id": "s-20261020-2-pregunta",
-  "type": "story",
-  "date": "2026-10-20T07:30:00-03:00",
-  "files": [
-   "s-20261020-2-pregunta.jpg"
-  ],
-  "status": "published",
-  "media_id": "18075683096727220",
-  "published_at": "2026-10-20T07:28:00-03:00"
- },
- {
-  "id": "s-20261021-1-tip",
-  "type": "story",
-  "date": "2026-10-21T10:00:00-03:00",
-  "files": [
-   "s-20261021-1-tip.jpg"
-  ],
-  "status": "published",
-  "media_id": "18102083942421753",
-  "permalink": "https://www.instagram.com/stories/facuiscaro.pro/4012843024364137899",
-  "published_at": "2026-10-21T10:09:52-03:00"
- },
- {
-  "id": "s-20261022-1-post",
-  "type": "story",
-  "date": "2026-10-22T10:00:00-03:00",
-  "files": [
-   "s-20261022-1-post.jpg"
-  ],
-  "status": "published",
-  "media_id": "18198766675390090",
-  "permalink": "https://www.instagram.com/stories/facuiscaro.pro/4013569479351059901",
-  "published_at": "2026-10-22T10:13:11-03:00"
- },
- {
-  "id": "s-20261023-1-diagnostico",
-  "type": "story",
-  "date": "2026-10-23T10:00:00-03:00",
-  "files": [
-   "s-20261023-1-diagnostico.jpg"
-  ],
-  "status": "published",
-  "media_id": "18102263273370512",
-  "permalink": "https://www.instagram.com/stories/facuiscaro.pro/4014292543294517038",
-  "published_at": "2026-10-23T10:09:47-03:00"
- },
- {
-  "id": "10-costo-no-responder",
-  "type": "post",
-  "date": "2026-10-27T19:00:00-03:00",
-  "files": [
-   "10-costo-no-responder_01.jpg",
-   "10-costo-no-responder_02.jpg",
-   "10-costo-no-responder_03.jpg",
-   "10-costo-no-responder_04.jpg",
-   "10-costo-no-responder_05.jpg"
-  ],
-  "caption": "¿Cuánto te cuesta no responder a tiempo? 💸\n\nHice la cuenta con un ejemplo simple: 20 consultas por día, 6 que esperan horas, 1 de cada 5 que se hubiera convertido en venta.\nResultado: más de una venta por día que se enfría sola.\n\nLa solución no es vivir pegado al celular. Es tener un sistema que responda por vos, con tu tono, y te pase las ventas listas.\n\nHacé la cuenta con tus números. Y si querés ver cómo funcionaría en tu negocio, comentá AGENTE y te escribo por DM 👇\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#atencionalcliente #ventas #pymesargentinas #IA #automatizacion",
-  "status": "published",
-  "keyword": "AGENTE",
-  "media_id": "18110012155903563",
-  "permalink": "https://www.instagram.com/p/DfA6G46CRum/",
-  "published_at": "2026-10-27T19:15:44-03:00"
- },
- {
-  "id": "11-ia-no-es-chatgpt",
-  "type": "post",
-  "date": "2026-10-29T19:00:00-03:00",
-  "files": [
-   "11-ia-no-es-chatgpt_01.jpg",
-   "11-ia-no-es-chatgpt_02.jpg",
-   "11-ia-no-es-chatgpt_03.jpg",
-   "11-ia-no-es-chatgpt_04.jpg",
-   "11-ia-no-es-chatgpt_05.jpg",
-   "11-ia-no-es-chatgpt_06.jpg"
-  ],
-  "caption": "Cuando digo \"IA para tu negocio\" casi todos piensan en ChatGPT 🤖\n\nPero lo que más resultados da en una pyme es menos glamoroso:\n1. Agentes que atienden y venden 24/7\n2. Automatizaciones que hacen solas las tareas repetitivas\n3. Análisis de datos para decidir sin planillas\n4. Marketing y contenido con tu voz, en menos tiempo\n\n¿Por cuál empezar? Depende de dónde está tu cuello de botella. Para verlo juntos, comentá EMPEZAR y te escribo por DM 👇\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#inteligenciaartificial #chatgpt #pymes #automatizacion #IAparanegocios",
-  "status": "published",
-  "keyword": "EMPEZAR",
-  "media_id": "18343995496261271",
-  "permalink": "https://www.instagram.com/p/DfGDGDRHdqk/",
-  "published_at": "2026-10-29T19:10:28-03:00"
- },
- {
-  "id": "r01-cafe-con-ia",
-  "type": "reel",
-  "date": "2026-10-23T11:00:00-03:00",
-  "files": [
-   "r01-cafe-con-ia.mp4"
-  ],
-  "cover": "r01-cafe-con-ia_cover.jpg",
-  "share_to_feed": true,
-  "caption": "Café con IA en Bonafide ☕🤖\n\nDueños de negocio, una mesa y casos reales: herramientas de inteligencia artificial que se pueden usar desde mañana.\n\nSin humo, sin letra chica. Empezamos por lo que más plata te deja.\n\n¿Querés estar en el próximo? Comentá CAFÉ y te aviso 👇\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#inteligenciaartificial #IAaplicada #emprendedores #dueñosdenegocio #pymes #SanLuis #VillaDeMerlo #SUMAIA",
-  "keyword": "CAFE",
-  "keyword_dm": "cafe",
-  "status": "published",
-  "notes": "OK de Facu 23/10: publicar ya; él etiqueta personas a mano. Música original, no marcar IA.",
-  "media_id": "18032049227911038",
-  "permalink": "https://www.instagram.com/reel/De1q8HKD9G7/",
-  "published_at": "2026-10-23T11:40:00-03:00"
- },
- {
-  "id": "s-20261026-1-tip",
-  "type": "story",
-  "date": "2026-10-26T10:00:00-03:00",
-  "files": [
-   "s-20261026-1-tip.jpg"
-  ],
-  "status": "published",
-  "media_id": "18023631650723062",
-  "permalink": "https://www.instagram.com/stories/facuiscaro.pro/4016466747352717177",
-  "published_at": "2026-10-26T10:09:33-03:00"
- },
- {
-  "id": "s-20261027-1-post",
-  "type": "story",
-  "date": "2026-10-27T10:00:00-03:00",
-  "files": [
-   "s-20261027-1-post.jpg"
-  ],
-  "status": "published",
-  "media_id": "17872812312647037",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4017191787358645337",
-  "published_at": "2026-10-27T10:10:05-03:00"
- },
- {
-  "id": "s-20261028-1-pregunta",
-  "type": "story",
-  "date": "2026-10-28T10:00:00-03:00",
-  "files": [
-   "s-20261028-1-pregunta.jpg"
-  ],
-  "status": "published",
-  "media_id": "17950850139298388",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4017913521782199277",
-  "published_at": "2026-10-28T10:04:02-03:00"
- },
- {
-  "id": "s-20261029-1-post",
-  "type": "story",
-  "date": "2026-10-29T10:00:00-03:00",
-  "files": [
-   "s-20261029-1-post.jpg"
-  ],
-  "status": "published",
-  "media_id": "17926836351205798",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4018641021681284757",
-  "published_at": "2026-10-29T10:09:27-03:00"
- },
- {
-  "id": "s-20261030-1-diagnostico",
-  "type": "story",
-  "date": "2026-10-30T10:00:00-03:00",
-  "files": [
-   "s-20261030-1-diagnostico.jpg"
-  ],
-  "status": "published",
-  "media_id": "18113678417614833",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4020973134856958999",
-  "published_at": "2026-11-01T15:22:56-03:00"
- },
- {
-  "id": "12-tareas-delegadas",
-  "type": "post",
-  "date": "2026-11-03T19:00:00-03:00",
-  "files": [
-   "12-tareas-delegadas_01.jpg",
-   "12-tareas-delegadas_02.jpg",
-   "12-tareas-delegadas_03.jpg",
-   "12-tareas-delegadas_04.jpg",
-   "12-tareas-delegadas_05.jpg",
-   "12-tareas-delegadas_06.jpg"
-  ],
-  "caption": "IA para pymes: las 7 tareas que ya no hago yo 🤖\n\nLa mayoría usa la IA para escribir textos. Yo la uso para sacarme de encima lo que se repite todas las semanas:\n1. Revisar cada hora qué anuncio gana y cuál pierde plata\n2. Responder comentarios y DMs con palabra clave\n3. Armar el contenido de redes de la semana\n4. Escribir el primer borrador de cada mail\n5. Editar reels\n6. Investigar qué anuncios le funcionan a la competencia\n7. Un informe semanal de cómo navegan mi tienda\n\nLa regla: la IA ejecuta, yo apruebo. Nada sale sin que lo mire, pero ya no arranco de cero.\n\nGuardalo para cuando lo necesites 🔖 Y si querés ver cuál te conviene delegar primero, comentá DELEGAR y te escribo por DM 👇\n\n¿Cuál de las 7 te sacarías de encima mañana?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#IAparapymes #automatizacion #productividad #dueñosdenegocio #inteligenciaartificial",
-  "status": "published",
-  "keyword": "DELEGAR",
-  "media_id": "18122739274909602",
-  "permalink": "https://www.instagram.com/p/DfS7B1NCQ-a/",
-  "published_at": "2026-11-03T19:10:10-03:00"
- },
- {
-  "id": "13-tipo-de-dueno",
-  "type": "post",
-  "date": "2026-11-05T19:00:00-03:00",
-  "files": [
-   "13-tipo-de-dueno_01.jpg",
-   "13-tipo-de-dueno_02.jpg",
-   "13-tipo-de-dueno_03.jpg",
-   "13-tipo-de-dueno_04.jpg",
-   "13-tipo-de-dueno_05.jpg",
-   "13-tipo-de-dueno_06.jpg"
-  ],
-  "caption": "Dueños de pymes: ¿qué tipo de dueño sos? 👀\n\n1. El bombero: apaga incendios todo el día\n2. El todólogo: hace todo él, porque \"nadie lo hace como yo\"\n3. El de las planillas: mil Excel y ninguno al día\n4. El coleccionista: paga varias apps y usa dos\n\nEl que más sufre es el todólogo. Su negocio crece hasta donde le dan sus horas, y si se toma vacaciones, todo se frena.\n\nMandáselo a tu socio y que confiese 😅 Y si querés el primer paso para salir del tuyo, comentá PERFIL y te escribo por DM 👇\n\n¿Cuál sos vos? Respondé con el número.\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#pymesargentinas #dueñosdenegocio #emprendedores #automatizacion #IAparanegocios",
-  "status": "published",
-  "keyword": "PERFIL",
-  "media_id": "18145604230592840",
-  "permalink": "https://www.instagram.com/p/DfYVXHjic0y/",
-  "published_at": "2026-11-05T21:36:25-03:00"
- },
- {
-  "id": "s-20261102-1-tip",
-  "type": "story",
-  "date": "2026-11-02T10:00:00-03:00",
-  "files": [
-   "s-20261102-1-tip.jpg"
-  ],
-  "status": "published",
-  "media_id": "18393028216230483",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4021540239243846456",
-  "published_at": "2026-11-02T10:09:41-03:00"
- },
- {
-  "id": "s-20261103-1-post",
-  "type": "story",
-  "date": "2026-11-03T10:00:00-03:00",
-  "files": [
-   "s-20261103-1-post.jpg"
-  ],
-  "status": "published",
-  "media_id": "18142269442722841",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4022264772226480762",
-  "published_at": "2026-11-03T10:09:12-03:00"
- },
- {
-  "id": "s-20261104-1-pregunta",
-  "type": "story",
-  "date": "2026-11-04T10:00:00-03:00",
-  "files": [
-   "s-20261104-1-pregunta.jpg"
-  ],
-  "status": "published",
-  "media_id": "18642349198032366",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4022989593448114715",
-  "published_at": "2026-11-04T10:09:18-03:00"
- },
- {
-  "id": "s-20261105-1-post",
-  "type": "story",
-  "date": "2026-11-05T10:00:00-03:00",
-  "files": [
-   "s-20261105-1-post.jpg"
-  ],
-  "status": "published",
-  "media_id": "18113859998238295",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4023714586083570770",
-  "published_at": "2026-11-05T10:09:42-03:00"
- },
- {
-  "id": "s-20261106-1-diagnostico",
-  "type": "story",
-  "date": "2026-11-06T10:00:00-03:00",
-  "files": [
-   "s-20261106-1-diagnostico.jpg"
-  ],
-  "status": "published",
-  "media_id": "18153366676615479",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4025081758462874223",
-  "published_at": "2026-11-07T07:26:01-03:00"
- },
- {
-  "id": "14-errores-chatgpt",
-  "type": "post",
-  "date": "2026-11-10T19:00:00-03:00",
-  "files": [
-   "14-errores-chatgpt_01.jpg",
-   "14-errores-chatgpt_02.jpg",
-   "14-errores-chatgpt_03.jpg",
-   "14-errores-chatgpt_04.jpg",
-   "14-errores-chatgpt_05.jpg",
-   "14-errores-chatgpt_06.jpg"
-  ],
-  "caption": "ChatGPT para negocios: 5 errores que te hacen perder tiempo (y cómo corregirlos) 🤖\n\nLa mayoría lo usa como si fuera Google. Pregunta corta, respuesta genérica y al rato: \"esto no sirve\".\n\nEl problema no es la herramienta. Es cómo le pedís.\n\n1. Pedirle sin contexto\n2. Quedarte con la primera respuesta\n3. Pegar datos de clientes sin pensar\n4. Creerle todo\n5. Usar el chat para lo que se repite todos los días\n\nGuardalo 🔖 y mandáselo a quien todavía lo usa como buscador.\n\nSi querés ver cómo usarlo bien en tu negocio, comentá CHATGPT y te escribo por DM 👇\n\n¿Cuál de los 5 cometías? Respondé con el número.\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#chatgptparanegocios #IAparapymes #dueñosdenegocio #pymesargentinas #productividad",
-  "keyword": "CHATGPT",
-  "status": "published",
-  "media_id": "18104274905056481",
-  "permalink": "https://www.instagram.com/p/DflHf9QiSVD/",
-  "published_at": "2026-11-10T20:45:25-03:00"
- },
- {
-  "id": "15-dia-de-un-dueno",
-  "type": "post",
-  "date": "2026-11-12T19:00:00-03:00",
-  "files": [
-   "15-dia-de-un-dueno_01.jpg",
-   "15-dia-de-un-dueno_02.jpg",
-   "15-dia-de-un-dueno_03.jpg",
-   "15-dia-de-un-dueno_04.jpg",
-   "15-dia-de-un-dueno_05.jpg",
-   "15-dia-de-un-dueno_06.jpg"
-  ],
-  "caption": "Automatizar tu negocio no es trabajar menos: es dejar de hacer lo repetitivo ⚙️\n\nMismo dueño, mismo martes. Dos días muy distintos.\n\nSin sistemas: WhatsApp desde la cama, Excel para ver el stock, cobros que perseguís y presupuestos que se enfrían.\n\nCon sistemas: un resumen a la mañana, un agente que respondió las consultas de la noche y recordatorios que salen solos. Vos, en lo que importa.\n\n(Horarios de ejemplo, pero seguro te suenan 😅)\n\nMandáselo a ese amigo que vive en el día 1. Y si querés saber qué sistema te conviene armar primero, comentá SISTEMA y te escribo por DM 👇\n\n¿Tu día se parece más al 1 o al 2?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#automatizacion #IAparapymes #dueñosdenegocio #pymesargentinas #emprendedoresargentinos",
-  "keyword": "SISTEMA",
-  "status": "published",
-  "media_id": "18394833889227036",
-  "permalink": "https://www.instagram.com/p/DfqGKu5ibr9/",
-  "published_at": "2026-11-12T19:10:01-03:00"
- },
- {
-  "id": "s-20261109-1-tip",
-  "type": "story",
-  "date": "2026-11-09T10:00:00-03:00",
-  "files": [
-   "s-20261109-1-tip.jpg"
-  ],
-  "status": "published",
-  "media_id": "17965413516231380",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4026610979999696570",
-  "published_at": "2026-11-09T10:04:19-03:00"
- },
- {
-  "id": "s-20261110-1-post",
-  "type": "story",
-  "date": "2026-11-10T10:00:00-03:00",
-  "files": [
-   "s-20261110-1-post.jpg"
-  ],
-  "status": "published",
-  "media_id": "18104867621339075",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4027517086187725101",
-  "published_at": "2026-11-10T16:04:39-03:00"
- },
- {
-  "id": "s-20261111-1-pregunta",
-  "type": "story",
-  "date": "2026-11-11T10:00:00-03:00",
-  "files": [
-   "s-20261111-1-pregunta.jpg"
-  ],
-  "status": "published",
-  "media_id": "18058488176804953",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4028063862705149260",
-  "published_at": "2026-11-11T10:11:00-03:00"
- },
- {
-  "id": "s-20261112-1-post",
-  "type": "story",
-  "date": "2026-11-12T10:00:00-03:00",
-  "files": [
-   "s-20261112-1-post.jpg"
-  ],
-  "status": "published",
-  "media_id": "18221356192347099",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4028787726937609856",
-  "published_at": "2026-11-12T10:09:08-03:00"
- },
- {
-  "id": "s-20261113-1-diagnostico",
-  "type": "story",
-  "date": "2026-11-13T10:00:00-03:00",
-  "files": [
-   "s-20261113-1-diagnostico.jpg"
-  ],
-  "status": "error",
-  "error": "13/11 10:1x: Composio caído (COMPOSIO_SEARCH_TOOLS y REMOTE_WORKBENCH devuelven \"Tool execution failed\"/\"connector server error\"). No se pudo confirmar si el intento quedó publicado: chequear historias de @facuiscaro.pro antes de reencolar."
- },
- {
-  "id": "s-20261116-1-tip",
-  "type": "story",
-  "date": "2026-11-16T10:00:00-03:00",
-  "files": [
-   "s-20261116-1-tip.jpg"
-  ],
-  "status": "published",
-  "media_id": "17920652541533255",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4031686794815815876",
-  "published_at": "2026-11-16T10:09:03-03:00"
- },
- {
-  "id": "s-20261117-1-post",
-  "type": "story",
-  "date": "2026-11-17T10:00:00-03:00",
-  "files": [
-   "s-20261117-1-post.jpg"
-  ],
-  "status": "published",
-  "media_id": "18107128751640446",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4032416408416620741",
-  "published_at": "2026-11-17T10:18:39-03:00"
- },
- {
-  "id": "16-prompts-pymes",
-  "type": "post",
-  "date": "2026-11-17T19:00:00-03:00",
-  "files": [
-   "16-prompts-pymes_01.jpg",
-   "16-prompts-pymes_02.jpg",
-   "16-prompts-pymes_03.jpg",
-   "16-prompts-pymes_04.jpg",
-   "16-prompts-pymes_05.jpg",
-   "16-prompts-pymes_06.jpg"
-  ],
-  "caption": "Prompts de IA para pymes: 10 para copiar y pegar hoy 🤖\n\nLe pedís a ChatGPT \"escribime un post\" y te devuelve algo que podría ser de cualquiera.\n\nEl truco: arrancá cada chat con 2 líneas. Qué vendés, a quién y con qué tono. Después pegá cualquiera de estos 10.\n\n✅ Ventas: seguimiento de presupuestos, objeciones y descripciones.\n✅ Clientes: preguntas frecuentes, reclamos y reseñas.\n✅ Gestión: ventas del mes, prioridades, procesos y contenido.\n\nSirven en ChatGPT, Claude o Gemini. Guardalo 🔖 para tenerlo a mano.\n\nSi querés adaptarlos a tu negocio, comentá PROMPTS y te escribo por DM 👇\n\n¿Cuál vas a probar primero? Respondé con el número.\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#promptsIA #chatgptparanegocios #IAparapymes #dueñosdenegocio #productividad",
-  "keyword": "PROMPTS",
-  "status": "published",
-  "media_id": "17902350249612635",
-  "permalink": "https://www.instagram.com/p/Df2_Q3RHcME/",
-  "published_at": "2026-11-17T19:19:47-03:00"
- },
- {
-  "id": "s-20261118-1-pregunta",
-  "type": "story",
-  "date": "2026-11-18T10:00:00-03:00",
-  "files": [
-   "s-20261118-1-pregunta.jpg"
-  ],
-  "status": "published",
-  "media_id": "17943977778385875",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4033138935967289941",
-  "published_at": "2026-11-18T10:14:12-03:00"
- },
- {
-  "id": "s-20261119-1-post",
-  "type": "story",
-  "date": "2026-11-19T10:00:00-03:00",
-  "files": [
-   "s-20261119-1-post.jpg"
-  ],
-  "status": "published",
-  "media_id": "18124377853822554",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4033861569533212170",
-  "published_at": "2026-11-19T10:09:57-03:00"
- },
- {
-  "id": "17-contratar-o-automatizar",
-  "type": "post",
-  "date": "2026-11-19T19:00:00-03:00",
-  "files": [
-   "17-contratar-o-automatizar_01.jpg",
-   "17-contratar-o-automatizar_02.jpg",
-   "17-contratar-o-automatizar_03.jpg",
-   "17-contratar-o-automatizar_04.jpg",
-   "17-contratar-o-automatizar_05.jpg",
-   "17-contratar-o-automatizar_06.jpg"
-  ],
-  "caption": "Automatizar tu negocio o contratar a alguien: 5 preguntas para decidir 🤔\n\nContratar para tapar un proceso roto es caro. La persona nueva hereda el desorden.\n\nAntes de decidir, respondé esto:\n\n1. ¿Se repite igual cada vez?\n2. ¿Necesita criterio o empatía?\n3. ¿Lo podés escribir paso a paso?\n4. ¿Cuántas veces pasa?\n5. ¿Qué pasa si sale mal?\n\nCasi siempre la respuesta es las dos cosas, en ese orden: primero automatizás lo repetitivo y después contratás para lo que necesita una persona.\n\nCada martes y jueves comparto cosas así. Seguime para no perderte la próxima.\n\nSi tenés una tarea que te hace dudar, comentá CONTRATAR y te escribo por DM 👇\n\n¿Vos qué estás por hacer: contratar o automatizar?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#automatizacion #IAparapymes #dueñosdenegocio #pymesargentinas #emprendedoresargentinos",
-  "keyword": "CONTRATAR",
-  "status": "published",
-  "notes": "Reemplazo educativo del tema 17 (historia personal De $0 a USD 1M): Facu no confirmó datos. El 17 original queda pendiente.",
-  "media_id": "18155566183542634",
-  "permalink": "https://www.instagram.com/p/Df8HwfAGZPq/",
-  "published_at": "2026-11-19T19:10:12-03:00"
- },
- {
-  "id": "s-20261120-1-diagnostico",
-  "type": "story",
-  "date": "2026-11-20T10:00:00-03:00",
-  "files": [
-   "s-20261120-1-diagnostico.jpg"
-  ],
-  "status": "published",
-  "media_id": "18149832139602503",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4034586074446661160",
-  "published_at": "2026-11-20T10:09:25-03:00"
- },
- {
-  "id": "s-20261123-1-tip",
-  "type": "story",
-  "date": "2026-11-23T10:00:00-03:00",
-  "files": [
-   "s-20261123-1-tip.jpg"
-  ],
-  "status": "published",
-  "media_id": "18067884062521053",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4036760490324592609",
-  "published_at": "2026-11-23T10:09:35-03:00"
- },
- {
-  "id": "s-20261124-1-post",
-  "type": "story",
-  "date": "2026-11-24T10:00:00-03:00",
-  "files": [
-   "s-20261124-1-post.jpg"
-  ],
-  "status": "published",
-  "media_id": "18251636734313694",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4037484969929591596",
-  "published_at": "2026-11-24T10:09:02-03:00"
- },
- {
-  "id": "18-mitos-ia-pymes",
-  "type": "post",
-  "date": "2026-11-24T19:00:00-03:00",
-  "files": [
-   "18-mitos-ia-pymes_01.jpg",
-   "18-mitos-ia-pymes_02.jpg",
-   "18-mitos-ia-pymes_03.jpg",
-   "18-mitos-ia-pymes_04.jpg",
-   "18-mitos-ia-pymes_05.jpg",
-   "18-mitos-ia-pymes_06.jpg"
-  ],
-  "caption": "IA para pymes: ¿verdadero o falso? 6 frases que escucho seguido 🤔\n\nRespondé antes de deslizar. Anotá V o F en cada una:\n\n1. La IA es solo para empresas grandes.\n2. Te va a reemplazar a vos o a tu equipo.\n3. Para usarla hay que saber programar.\n4. Lo que pegás en un chat puede quedar guardado.\n5. La IA nunca se equivoca.\n6. Automatizar un proceso desordenado lo arregla.\n\nLas respuestas están en el carrusel. Ojo con la 6: es la más cara.\n\nContame en los comentarios cuántas acertaste. Y si querés ver qué conviene automatizar en tu negocio, comentá MITOS y te escribo por DM 👇\n\n¿Cuál te sorprendió más?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#IAparapymes #inteligenciaartificial #automatizacion #pymesargentinas #dueñosdenegocio",
-  "keyword": "MITOS",
-  "status": "published",
-  "notes": "Tema 18 del calendario · cream · mecánica comentar",
-  "media_id": "17893365873620246",
-  "permalink": "https://www.instagram.com/p/DgJKNVjDbmW/",
-  "published_at": "2026-11-24T20:41:46-03:00"
- },
- {
-  "id": "s-20261125-1-pregunta",
-  "type": "story",
-  "date": "2026-11-25T10:00:00-03:00",
-  "files": [
-   "s-20261125-1-pregunta.jpg"
-  ],
-  "status": "published",
-  "media_id": "18454712893133566",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4038209996488508629",
-  "published_at": "2026-11-25T10:09:32-03:00"
- },
- {
-  "id": "s-20261126-1-post",
-  "type": "story",
-  "date": "2026-11-26T10:00:00-03:00",
-  "files": [
-   "s-20261126-1-post.jpg"
-  ],
-  "status": "published",
-  "media_id": "17919778881496681",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4038936798353777353",
-  "published_at": "2026-11-26T10:13:31-03:00"
- },
- {
-  "id": "19-herramientas-ia-gratis",
-  "type": "post",
-  "date": "2026-11-26T19:00:00-03:00",
-  "files": [
-   "19-herramientas-ia-gratis_01.jpg",
-   "19-herramientas-ia-gratis_02.jpg",
-   "19-herramientas-ia-gratis_03.jpg",
-   "19-herramientas-ia-gratis_04.jpg",
-   "19-herramientas-ia-gratis_05.jpg",
-   "19-herramientas-ia-gratis_06.jpg"
-  ],
-  "caption": "Herramientas de IA gratis para tu negocio: las 6 que usaría si arrancara hoy 🛠️\n\nNo hace falta pagar una app para empezar. Todas estas tienen versión gratuita:\n\n1. Un chat de IA (ChatGPT, Claude o Gemini)\n2. NotebookLM, para preguntarle a tus propios documentos\n3. Perplexity, para investigar con fuentes\n4. Canva, para placas y presentaciones\n5. Make o Zapier, para conectar tus apps\n6. WhatsApp Business, para respuestas rápidas y mensajes automáticos\n\nEl truco no es usarlas todas. Es elegir la tarea que más tiempo te roba y empezar por una.\n\nOjo: los planes gratis cambian seguido. Revisá los límites antes de armar algo importante.\n\nGuardalo 🔖 para cuando lo necesites. Y si no sabés por cuál empezar, comentá GRATIS y te escribo por DM 👇\n\n¿Cuál de las 6 ya usás?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#herramientasIA #IAparapymes #automatizacion #productividad #emprendedoresargentinos",
-  "keyword": "GRATIS",
-  "status": "published",
-  "notes": "Tema 19 del calendario · dark · mecánica guardar/compartir",
-  "media_id": "18155479459553695",
-  "permalink": "https://www.instagram.com/p/DgOJWAlmRbO/",
-  "published_at": "2026-11-26T19:10:23-03:00"
- },
- {
-  "id": "s-20261127-1-diagnostico",
-  "type": "story",
-  "date": "2026-11-27T10:00:00-03:00",
-  "files": [
-   "s-20261127-1-diagnostico.jpg"
-  ],
-  "status": "published",
-  "media_id": "18015887705766404",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4039662349133603965",
-  "published_at": "2026-11-27T10:15:04-03:00"
- },
- {
-  "id": "s-20261130-1-tip",
-  "type": "story",
-  "date": "2026-11-30T10:00:00-03:00",
-  "files": [
-   "s-20261130-1-tip.jpg"
-  ],
-  "status": "published",
-  "media_id": "18146952838609281",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4041833617085743557",
-  "published_at": "2026-11-30T10:08:59-03:00"
- },
- {
-  "id": "s-20261201-1-post",
-  "type": "story",
-  "date": "2026-12-01T10:00:00-03:00",
-  "files": [
-   "s-20261201-1-post.jpg"
-  ],
-  "status": "published",
-  "notes": "Historia de la mañana: el post 20 sale a las 19:00; si se publica antes, el CTA dice 'está en el perfil'. Mismo esquema que semanas anteriores.",
-  "media_id": "18159559261535271",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4042558749777336700",
-  "published_at": "2026-12-01T10:09:41-03:00"
- },
- {
-  "id": "20-frases-emprender",
-  "type": "post",
-  "date": "2026-12-01T19:00:00-03:00",
-  "files": [
-   "20-frases-emprender_01.jpg",
-   "20-frases-emprender_02.jpg",
-   "20-frases-emprender_03.jpg",
-   "20-frases-emprender_04.jpg",
-   "20-frases-emprender_05.jpg",
-   "20-frases-emprender_06.jpg"
-  ],
-  "caption": "Lecciones de emprender: 10 frases que me hubiera gustado escuchar antes 💡\n\nLa mayoría las aprende pagando caro. Vos las leés en un minuto.\n\n1. Si todo pasa por vos, tu negocio tiene un techo: tus horas.\n2. Lo que no medís, lo decidís a ojo.\n3. Facturar no es ganar. Mirá la caja.\n4. Automatizá antes de contratar.\n5. Probá rápido y escalá solo lo que funciona.\n6. Si no lo podés escribir paso a paso, no lo podés delegar.\n7. El cliente que espera una respuesta se enfría.\n8. La herramienta casi nunca es el problema. El proceso, casi siempre.\n9. Decir que no también es una estrategia.\n10. Tu tiempo es el recurso más caro del negocio.\n\nMandáselo a ese amigo que está por arrancar su negocio 🙌\n\nSi querés ver cuál aplicar primero en el tuyo, comentá FRASES y te escribo por DM 👇\n\n¿Cuál te pegó más? Respondé con el número.\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#emprendedoresargentinos #dueñosdenegocio #pymesargentinas #IAparapymes #mentalidademprendedora",
-  "keyword": "FRASES",
-  "status": "published",
-  "notes": "Tema 20 del calendario · cream · mecánica compartir · sin '15 años' en placas ni caption (dato no confirmado por Facu)",
-  "media_id": "18136176130744000",
-  "permalink": "https://www.instagram.com/p/DgbBTPFGbrs/",
-  "published_at": "2026-12-01T19:10:15-03:00"
- },
- {
-  "id": "s-20261202-1-pregunta",
-  "type": "story",
-  "date": "2026-12-02T10:00:00-03:00",
-  "files": [
-   "s-20261202-1-pregunta.jpg"
-  ],
-  "status": "published",
-  "media_id": "17996788911085707",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4043285186100627260",
-  "published_at": "2026-12-02T10:12:59-03:00"
- },
- {
-  "id": "s-20261203-1-post",
-  "type": "story",
-  "date": "2026-12-03T10:00:00-03:00",
-  "files": [
-   "s-20261203-1-post.jpg"
-  ],
-  "status": "published",
-  "media_id": "18349153879279732",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4044012678843282155",
-  "published_at": "2026-12-03T10:18:23-03:00"
- },
- {
-  "id": "21-errores-bot-whatsapp",
-  "type": "post",
-  "date": "2026-12-03T19:00:00-03:00",
-  "files": [
-   "21-errores-bot-whatsapp_01.jpg",
-   "21-errores-bot-whatsapp_02.jpg",
-   "21-errores-bot-whatsapp_03.jpg",
-   "21-errores-bot-whatsapp_04.jpg",
-   "21-errores-bot-whatsapp_05.jpg",
-   "21-errores-bot-whatsapp_06.jpg"
-  ],
-  "caption": "Bot de WhatsApp para tu negocio: 3 errores que espantan clientes 🤖\n\nPonés un bot para ahorrar tiempo… y terminás perdiendo ventas. No por la IA: por cómo está configurado.\n\n1. No dejar hablar con una persona. Que detecte cuándo derivar y te pase la charla con un resumen.\n2. Responder con datos viejos. Conectalo a tu catálogo o planilla real.\n3. Sonar a robot. Respuestas cortas, con tu tono, y una pregunta por vez.\n\nCada martes y jueves comparto cómo usar la IA en una pyme sin humo. Seguime para no perderte el próximo.\n\nSi querés que revisemos cómo responde el tuyo (o si te conviene uno), comentá BOT y te escribo por DM 👇\n\n¿Tenés bot en WhatsApp? Respondé sí o no.\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#whatsappbusiness #chatbot #atencionalcliente #IAparapymes #automatizacion",
-  "keyword": "BOT",
-  "status": "published",
-  "notes": "Reemplazo educativo del tema 21 (historia personal '3 errores que me costaron plata'): Facu no confirmó datos. Preguntas enviadas por push el 29/11.",
-  "media_id": "18135004924763840",
-  "permalink": "https://www.instagram.com/p/DggQu7jISEX/",
-  "published_at": "2026-12-03T20:01:20-03:00"
- },
- {
-  "id": "s-20261204-1-diagnostico",
-  "type": "story",
-  "date": "2026-12-04T10:00:00-03:00",
-  "files": [
-   "s-20261204-1-diagnostico.jpg"
-  ],
-  "status": "published",
-  "media_id": "17877827676639399",
-  "permalink": "https://www.instagram.com/stories/sumamasia/4044733194033993013",
-  "published_at": "2026-12-04T10:09:56-03:00"
- },
- {
-  "id": "s-20261207-1-tip",
-  "type": "story",
-  "date": "2026-12-07T10:00:00-03:00",
-  "files": [
-   "s-20261207-1-tip.jpg"
-  ],
-  "status": "approved",
-  "notes": "Tip de la semana: etiquetas de WhatsApp Business"
- },
- {
-  "id": "s-20261208-1-post",
-  "type": "story",
-  "date": "2026-12-08T10:00:00-03:00",
-  "files": [
-   "s-20261208-1-post.jpg"
-  ],
-  "status": "approved",
-  "notes": "Historia de la mañana del post 22 (sale 19 h): el CTA dice 'Sale a las 19 h'."
- },
- {
-  "id": "22-checklist-automatizar",
-  "type": "post",
-  "date": "2026-12-08T19:00:00-03:00",
-  "files": [
-   "22-checklist-automatizar_01.jpg",
-   "22-checklist-automatizar_02.jpg",
-   "22-checklist-automatizar_03.jpg",
-   "22-checklist-automatizar_04.jpg",
-   "22-checklist-automatizar_05.jpg",
-   "22-checklist-automatizar_06.jpg",
-   "22-checklist-automatizar_07.jpg"
-  ],
-  "caption": "Automatizar mi negocio: ¿por dónde empiezo? Primero, este checklist ✅\n\nLa mayoría compra una herramienta de IA y después se da cuenta de que automatizó el desorden. Una máquina hace más rápido lo que ya hacés. Si el proceso está mal, falla más rápido.\n\nAntes de gastar, tildá estos 8 puntos:\n\n1. Tenés tareas que se repiten igual todas las semanas.\n2. Podés escribir el paso a paso de cada una.\n3. Sabés cuánto tiempo te lleva cada una.\n4. Precios y stock están en un solo lugar, al día.\n5. Las consultas quedan registradas, no solo en tu celular.\n6. Ya usás alguna herramienta digital.\n7. Sabés qué querés ganar: horas, ventas o menos errores.\n8. Alguien va a revisar lo que hace el sistema las primeras semanas.\n\n6 a 8: estás listo. 3 a 5: ordená primero. 0 a 2: todavía no compres herramientas.\n\nGuardalo 🔖 para cuando lo necesites. Y si querés ver por dónde arrancar con tu resultado, comentá CHECKLIST y te escribo por DM 👇\n\n¿Cuántos tildaste?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#automatizacion #IAparapymes #pymesargentinas #transformaciondigital #emprendedoresargentinos",
-  "keyword": "CHECKLIST",
-  "status": "approved",
-  "notes": "Tema 22 del calendario · cream · mecánica guardar · portada sorpresa, cierre calmo"
- },
- {
-  "id": "s-20261209-1-pregunta",
-  "type": "story",
-  "date": "2026-12-09T10:00:00-03:00",
-  "files": [
-   "s-20261209-1-pregunta.jpg"
-  ],
-  "status": "approved",
-  "notes": "Pregunta para DM: qué número del negocio no sabés (prepara el post 23)"
- },
- {
-  "id": "s-20261210-1-post",
-  "type": "story",
-  "date": "2026-12-10T10:00:00-03:00",
-  "files": [
-   "s-20261210-1-post.jpg"
-  ],
-  "status": "approved",
-  "notes": "Historia de la mañana del post 23 (sale 19 h)."
- },
- {
-  "id": "23-numeros-cada-manana",
-  "type": "post",
-  "date": "2026-12-10T19:00:00-03:00",
-  "files": [
-   "23-numeros-cada-manana_01.jpg",
-   "23-numeros-cada-manana_02.jpg",
-   "23-numeros-cada-manana_03.jpg",
-   "23-numeros-cada-manana_04.jpg",
-   "23-numeros-cada-manana_05.jpg",
-   "23-numeros-cada-manana_06.jpg"
-  ],
-  "caption": "Indicadores para tu negocio: los 5 números que miraría cada mañana 📊\n\nLa mayoría mira la facturación y nada más. Pero la facturación avisa tarde: cuando baja, el problema empezó hace semanas.\n\nEstos 5 avisan antes:\n\n1. Ventas de ayer vs. el mismo día de la semana pasada (contra ayer engaña: un lunes no es un sábado).\n2. Consultas sin responder y cuánto llevan esperando.\n3. Cobros pendientes: lo vendido que todavía no entró.\n4. Gasto en anuncios vs. lo que vendieron esos anuncios.\n5. Productos por quedarse sin stock.\n\nCinco números, cinco minutos, con el café. El truco es no abrir 5 sistemas: que un tablero o un mensaje automático te los junte y te avise solo cuando algo se sale de lo normal.\n\nCada martes y jueves comparto cómo usar la IA en una pyme sin humo. Seguime para no perderte el próximo.\n\nGuardalo 🔖 y si querés tener el tuyo sin planillas, comentá TABLERO y te escribo por DM 👇\n\n¿Cuál de los 5 no sabés hoy?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#indicadores #tablerodecontrol #IAparapymes #gestiondenegocios #automatizacion",
-  "keyword": "TABLERO",
-  "status": "approved",
-  "notes": "Reemplazo educativo del tema 23 (Caso TodoTrail: tablero horario): Facu no confirmó datos. Preguntas enviadas por push el 6/12. El caso queda como 23b a reubicar · dark · guardar/seguir"
- },
- {
-  "id": "s-20261211-1-diagnostico",
-  "type": "story",
-  "date": "2026-12-11T10:00:00-03:00",
-  "files": [
-   "s-20261211-1-diagnostico.jpg"
-  ],
-  "status": "approved",
-  "notes": "CTA diagnóstico · enero con plan"
- }
+  {
+    "id": "s-20261020-1-lanzamiento",
+    "type": "story",
+    "date": "2026-10-20T07:30:00-03:00",
+    "files": [
+      "s-20261020-1-lanzamiento.jpg"
+    ],
+    "status": "published",
+    "media_id": "18248065060313005",
+    "published_at": "2026-10-20T07:28:00-03:00"
+  },
+  {
+    "id": "s-20261020-2-pregunta",
+    "type": "story",
+    "date": "2026-10-20T07:30:00-03:00",
+    "files": [
+      "s-20261020-2-pregunta.jpg"
+    ],
+    "status": "published",
+    "media_id": "18075683096727220",
+    "published_at": "2026-10-20T07:28:00-03:00"
+  },
+  {
+    "id": "s-20261021-1-tip",
+    "type": "story",
+    "date": "2026-10-21T10:00:00-03:00",
+    "files": [
+      "s-20261021-1-tip.jpg"
+    ],
+    "status": "published",
+    "media_id": "18102083942421753",
+    "permalink": "https://www.instagram.com/stories/facuiscaro.pro/4012843024364137899",
+    "published_at": "2026-10-21T10:09:52-03:00"
+  },
+  {
+    "id": "s-20261022-1-post",
+    "type": "story",
+    "date": "2026-10-22T10:00:00-03:00",
+    "files": [
+      "s-20261022-1-post.jpg"
+    ],
+    "status": "published",
+    "media_id": "18198766675390090",
+    "permalink": "https://www.instagram.com/stories/facuiscaro.pro/4013569479351059901",
+    "published_at": "2026-10-22T10:13:11-03:00"
+  },
+  {
+    "id": "s-20261023-1-diagnostico",
+    "type": "story",
+    "date": "2026-10-23T10:00:00-03:00",
+    "files": [
+      "s-20261023-1-diagnostico.jpg"
+    ],
+    "status": "published",
+    "media_id": "18102263273370512",
+    "permalink": "https://www.instagram.com/stories/facuiscaro.pro/4014292543294517038",
+    "published_at": "2026-10-23T10:09:47-03:00"
+  },
+  {
+    "id": "10-costo-no-responder",
+    "type": "post",
+    "date": "2026-10-27T19:00:00-03:00",
+    "files": [
+      "10-costo-no-responder_01.jpg",
+      "10-costo-no-responder_02.jpg",
+      "10-costo-no-responder_03.jpg",
+      "10-costo-no-responder_04.jpg",
+      "10-costo-no-responder_05.jpg"
+    ],
+    "caption": "¿Cuánto te cuesta no responder a tiempo? 💸\n\nHice la cuenta con un ejemplo simple: 20 consultas por día, 6 que esperan horas, 1 de cada 5 que se hubiera convertido en venta.\nResultado: más de una venta por día que se enfría sola.\n\nLa solución no es vivir pegado al celular. Es tener un sistema que responda por vos, con tu tono, y te pase las ventas listas.\n\nHacé la cuenta con tus números. Y si querés ver cómo funcionaría en tu negocio, comentá AGENTE y te escribo por DM 👇\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#atencionalcliente #ventas #pymesargentinas #IA #automatizacion",
+    "status": "published",
+    "keyword": "AGENTE",
+    "media_id": "18110012155903563",
+    "permalink": "https://www.instagram.com/p/DfA6G46CRum/",
+    "published_at": "2026-10-27T19:15:44-03:00"
+  },
+  {
+    "id": "11-ia-no-es-chatgpt",
+    "type": "post",
+    "date": "2026-10-29T19:00:00-03:00",
+    "files": [
+      "11-ia-no-es-chatgpt_01.jpg",
+      "11-ia-no-es-chatgpt_02.jpg",
+      "11-ia-no-es-chatgpt_03.jpg",
+      "11-ia-no-es-chatgpt_04.jpg",
+      "11-ia-no-es-chatgpt_05.jpg",
+      "11-ia-no-es-chatgpt_06.jpg"
+    ],
+    "caption": "Cuando digo \"IA para tu negocio\" casi todos piensan en ChatGPT 🤖\n\nPero lo que más resultados da en una pyme es menos glamoroso:\n1. Agentes que atienden y venden 24/7\n2. Automatizaciones que hacen solas las tareas repetitivas\n3. Análisis de datos para decidir sin planillas\n4. Marketing y contenido con tu voz, en menos tiempo\n\n¿Por cuál empezar? Depende de dónde está tu cuello de botella. Para verlo juntos, comentá EMPEZAR y te escribo por DM 👇\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#inteligenciaartificial #chatgpt #pymes #automatizacion #IAparanegocios",
+    "status": "published",
+    "keyword": "EMPEZAR",
+    "media_id": "18343995496261271",
+    "permalink": "https://www.instagram.com/p/DfGDGDRHdqk/",
+    "published_at": "2026-10-29T19:10:28-03:00"
+  },
+  {
+    "id": "r01-cafe-con-ia",
+    "type": "reel",
+    "date": "2026-10-23T11:00:00-03:00",
+    "files": [
+      "r01-cafe-con-ia.mp4"
+    ],
+    "cover": "r01-cafe-con-ia_cover.jpg",
+    "share_to_feed": true,
+    "caption": "Café con IA en Bonafide ☕🤖\n\nDueños de negocio, una mesa y casos reales: herramientas de inteligencia artificial que se pueden usar desde mañana.\n\nSin humo, sin letra chica. Empezamos por lo que más plata te deja.\n\n¿Querés estar en el próximo? Comentá CAFÉ y te aviso 👇\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#inteligenciaartificial #IAaplicada #emprendedores #dueñosdenegocio #pymes #SanLuis #VillaDeMerlo #SUMAIA",
+    "keyword": "CAFE",
+    "keyword_dm": "cafe",
+    "status": "published",
+    "notes": "OK de Facu 23/10: publicar ya; él etiqueta personas a mano. Música original, no marcar IA.",
+    "media_id": "18032049227911038",
+    "permalink": "https://www.instagram.com/reel/De1q8HKD9G7/",
+    "published_at": "2026-10-23T11:40:00-03:00"
+  },
+  {
+    "id": "s-20261026-1-tip",
+    "type": "story",
+    "date": "2026-10-26T10:00:00-03:00",
+    "files": [
+      "s-20261026-1-tip.jpg"
+    ],
+    "status": "published",
+    "media_id": "18023631650723062",
+    "permalink": "https://www.instagram.com/stories/facuiscaro.pro/4016466747352717177",
+    "published_at": "2026-10-26T10:09:33-03:00"
+  },
+  {
+    "id": "s-20261027-1-post",
+    "type": "story",
+    "date": "2026-10-27T10:00:00-03:00",
+    "files": [
+      "s-20261027-1-post.jpg"
+    ],
+    "status": "published",
+    "media_id": "17872812312647037",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4017191787358645337",
+    "published_at": "2026-10-27T10:10:05-03:00"
+  },
+  {
+    "id": "s-20261028-1-pregunta",
+    "type": "story",
+    "date": "2026-10-28T10:00:00-03:00",
+    "files": [
+      "s-20261028-1-pregunta.jpg"
+    ],
+    "status": "published",
+    "media_id": "17950850139298388",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4017913521782199277",
+    "published_at": "2026-10-28T10:04:02-03:00"
+  },
+  {
+    "id": "s-20261029-1-post",
+    "type": "story",
+    "date": "2026-10-29T10:00:00-03:00",
+    "files": [
+      "s-20261029-1-post.jpg"
+    ],
+    "status": "published",
+    "media_id": "17926836351205798",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4018641021681284757",
+    "published_at": "2026-10-29T10:09:27-03:00"
+  },
+  {
+    "id": "s-20261030-1-diagnostico",
+    "type": "story",
+    "date": "2026-10-30T10:00:00-03:00",
+    "files": [
+      "s-20261030-1-diagnostico.jpg"
+    ],
+    "status": "published",
+    "media_id": "18113678417614833",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4020973134856958999",
+    "published_at": "2026-11-01T15:22:56-03:00"
+  },
+  {
+    "id": "12-tareas-delegadas",
+    "type": "post",
+    "date": "2026-11-03T19:00:00-03:00",
+    "files": [
+      "12-tareas-delegadas_01.jpg",
+      "12-tareas-delegadas_02.jpg",
+      "12-tareas-delegadas_03.jpg",
+      "12-tareas-delegadas_04.jpg",
+      "12-tareas-delegadas_05.jpg",
+      "12-tareas-delegadas_06.jpg"
+    ],
+    "caption": "IA para pymes: las 7 tareas que ya no hago yo 🤖\n\nLa mayoría usa la IA para escribir textos. Yo la uso para sacarme de encima lo que se repite todas las semanas:\n1. Revisar cada hora qué anuncio gana y cuál pierde plata\n2. Responder comentarios y DMs con palabra clave\n3. Armar el contenido de redes de la semana\n4. Escribir el primer borrador de cada mail\n5. Editar reels\n6. Investigar qué anuncios le funcionan a la competencia\n7. Un informe semanal de cómo navegan mi tienda\n\nLa regla: la IA ejecuta, yo apruebo. Nada sale sin que lo mire, pero ya no arranco de cero.\n\nGuardalo para cuando lo necesites 🔖 Y si querés ver cuál te conviene delegar primero, comentá DELEGAR y te escribo por DM 👇\n\n¿Cuál de las 7 te sacarías de encima mañana?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#IAparapymes #automatizacion #productividad #dueñosdenegocio #inteligenciaartificial",
+    "status": "published",
+    "keyword": "DELEGAR",
+    "media_id": "18122739274909602",
+    "permalink": "https://www.instagram.com/p/DfS7B1NCQ-a/",
+    "published_at": "2026-11-03T19:10:10-03:00"
+  },
+  {
+    "id": "13-tipo-de-dueno",
+    "type": "post",
+    "date": "2026-11-05T19:00:00-03:00",
+    "files": [
+      "13-tipo-de-dueno_01.jpg",
+      "13-tipo-de-dueno_02.jpg",
+      "13-tipo-de-dueno_03.jpg",
+      "13-tipo-de-dueno_04.jpg",
+      "13-tipo-de-dueno_05.jpg",
+      "13-tipo-de-dueno_06.jpg"
+    ],
+    "caption": "Dueños de pymes: ¿qué tipo de dueño sos? 👀\n\n1. El bombero: apaga incendios todo el día\n2. El todólogo: hace todo él, porque \"nadie lo hace como yo\"\n3. El de las planillas: mil Excel y ninguno al día\n4. El coleccionista: paga varias apps y usa dos\n\nEl que más sufre es el todólogo. Su negocio crece hasta donde le dan sus horas, y si se toma vacaciones, todo se frena.\n\nMandáselo a tu socio y que confiese 😅 Y si querés el primer paso para salir del tuyo, comentá PERFIL y te escribo por DM 👇\n\n¿Cuál sos vos? Respondé con el número.\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#pymesargentinas #dueñosdenegocio #emprendedores #automatizacion #IAparanegocios",
+    "status": "published",
+    "keyword": "PERFIL",
+    "media_id": "18145604230592840",
+    "permalink": "https://www.instagram.com/p/DfYVXHjic0y/",
+    "published_at": "2026-11-05T21:36:25-03:00"
+  },
+  {
+    "id": "s-20261102-1-tip",
+    "type": "story",
+    "date": "2026-11-02T10:00:00-03:00",
+    "files": [
+      "s-20261102-1-tip.jpg"
+    ],
+    "status": "published",
+    "media_id": "18393028216230483",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4021540239243846456",
+    "published_at": "2026-11-02T10:09:41-03:00"
+  },
+  {
+    "id": "s-20261103-1-post",
+    "type": "story",
+    "date": "2026-11-03T10:00:00-03:00",
+    "files": [
+      "s-20261103-1-post.jpg"
+    ],
+    "status": "published",
+    "media_id": "18142269442722841",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4022264772226480762",
+    "published_at": "2026-11-03T10:09:12-03:00"
+  },
+  {
+    "id": "s-20261104-1-pregunta",
+    "type": "story",
+    "date": "2026-11-04T10:00:00-03:00",
+    "files": [
+      "s-20261104-1-pregunta.jpg"
+    ],
+    "status": "published",
+    "media_id": "18642349198032366",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4022989593448114715",
+    "published_at": "2026-11-04T10:09:18-03:00"
+  },
+  {
+    "id": "s-20261105-1-post",
+    "type": "story",
+    "date": "2026-11-05T10:00:00-03:00",
+    "files": [
+      "s-20261105-1-post.jpg"
+    ],
+    "status": "published",
+    "media_id": "18113859998238295",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4023714586083570770",
+    "published_at": "2026-11-05T10:09:42-03:00"
+  },
+  {
+    "id": "s-20261106-1-diagnostico",
+    "type": "story",
+    "date": "2026-11-06T10:00:00-03:00",
+    "files": [
+      "s-20261106-1-diagnostico.jpg"
+    ],
+    "status": "published",
+    "media_id": "18153366676615479",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4025081758462874223",
+    "published_at": "2026-11-07T07:26:01-03:00"
+  },
+  {
+    "id": "14-errores-chatgpt",
+    "type": "post",
+    "date": "2026-11-10T19:00:00-03:00",
+    "files": [
+      "14-errores-chatgpt_01.jpg",
+      "14-errores-chatgpt_02.jpg",
+      "14-errores-chatgpt_03.jpg",
+      "14-errores-chatgpt_04.jpg",
+      "14-errores-chatgpt_05.jpg",
+      "14-errores-chatgpt_06.jpg"
+    ],
+    "caption": "ChatGPT para negocios: 5 errores que te hacen perder tiempo (y cómo corregirlos) 🤖\n\nLa mayoría lo usa como si fuera Google. Pregunta corta, respuesta genérica y al rato: \"esto no sirve\".\n\nEl problema no es la herramienta. Es cómo le pedís.\n\n1. Pedirle sin contexto\n2. Quedarte con la primera respuesta\n3. Pegar datos de clientes sin pensar\n4. Creerle todo\n5. Usar el chat para lo que se repite todos los días\n\nGuardalo 🔖 y mandáselo a quien todavía lo usa como buscador.\n\nSi querés ver cómo usarlo bien en tu negocio, comentá CHATGPT y te escribo por DM 👇\n\n¿Cuál de los 5 cometías? Respondé con el número.\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#chatgptparanegocios #IAparapymes #dueñosdenegocio #pymesargentinas #productividad",
+    "keyword": "CHATGPT",
+    "status": "published",
+    "media_id": "18104274905056481",
+    "permalink": "https://www.instagram.com/p/DflHf9QiSVD/",
+    "published_at": "2026-11-10T20:45:25-03:00"
+  },
+  {
+    "id": "15-dia-de-un-dueno",
+    "type": "post",
+    "date": "2026-11-12T19:00:00-03:00",
+    "files": [
+      "15-dia-de-un-dueno_01.jpg",
+      "15-dia-de-un-dueno_02.jpg",
+      "15-dia-de-un-dueno_03.jpg",
+      "15-dia-de-un-dueno_04.jpg",
+      "15-dia-de-un-dueno_05.jpg",
+      "15-dia-de-un-dueno_06.jpg"
+    ],
+    "caption": "Automatizar tu negocio no es trabajar menos: es dejar de hacer lo repetitivo ⚙️\n\nMismo dueño, mismo martes. Dos días muy distintos.\n\nSin sistemas: WhatsApp desde la cama, Excel para ver el stock, cobros que perseguís y presupuestos que se enfrían.\n\nCon sistemas: un resumen a la mañana, un agente que respondió las consultas de la noche y recordatorios que salen solos. Vos, en lo que importa.\n\n(Horarios de ejemplo, pero seguro te suenan 😅)\n\nMandáselo a ese amigo que vive en el día 1. Y si querés saber qué sistema te conviene armar primero, comentá SISTEMA y te escribo por DM 👇\n\n¿Tu día se parece más al 1 o al 2?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#automatizacion #IAparapymes #dueñosdenegocio #pymesargentinas #emprendedoresargentinos",
+    "keyword": "SISTEMA",
+    "status": "published",
+    "media_id": "18394833889227036",
+    "permalink": "https://www.instagram.com/p/DfqGKu5ibr9/",
+    "published_at": "2026-11-12T19:10:01-03:00"
+  },
+  {
+    "id": "s-20261109-1-tip",
+    "type": "story",
+    "date": "2026-11-09T10:00:00-03:00",
+    "files": [
+      "s-20261109-1-tip.jpg"
+    ],
+    "status": "published",
+    "media_id": "17965413516231380",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4026610979999696570",
+    "published_at": "2026-11-09T10:04:19-03:00"
+  },
+  {
+    "id": "s-20261110-1-post",
+    "type": "story",
+    "date": "2026-11-10T10:00:00-03:00",
+    "files": [
+      "s-20261110-1-post.jpg"
+    ],
+    "status": "published",
+    "media_id": "18104867621339075",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4027517086187725101",
+    "published_at": "2026-11-10T16:04:39-03:00"
+  },
+  {
+    "id": "s-20261111-1-pregunta",
+    "type": "story",
+    "date": "2026-11-11T10:00:00-03:00",
+    "files": [
+      "s-20261111-1-pregunta.jpg"
+    ],
+    "status": "published",
+    "media_id": "18058488176804953",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4028063862705149260",
+    "published_at": "2026-11-11T10:11:00-03:00"
+  },
+  {
+    "id": "s-20261112-1-post",
+    "type": "story",
+    "date": "2026-11-12T10:00:00-03:00",
+    "files": [
+      "s-20261112-1-post.jpg"
+    ],
+    "status": "published",
+    "media_id": "18221356192347099",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4028787726937609856",
+    "published_at": "2026-11-12T10:09:08-03:00"
+  },
+  {
+    "id": "s-20261113-1-diagnostico",
+    "type": "story",
+    "date": "2026-11-13T10:00:00-03:00",
+    "files": [
+      "s-20261113-1-diagnostico.jpg"
+    ],
+    "status": "error",
+    "error": "13/11 10:1x: Composio caído (COMPOSIO_SEARCH_TOOLS y REMOTE_WORKBENCH devuelven \"Tool execution failed\"/\"connector server error\"). No se pudo confirmar si el intento quedó publicado: chequear historias de @facuiscaro.pro antes de reencolar."
+  },
+  {
+    "id": "s-20261116-1-tip",
+    "type": "story",
+    "date": "2026-11-16T10:00:00-03:00",
+    "files": [
+      "s-20261116-1-tip.jpg"
+    ],
+    "status": "published",
+    "media_id": "17920652541533255",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4031686794815815876",
+    "published_at": "2026-11-16T10:09:03-03:00"
+  },
+  {
+    "id": "s-20261117-1-post",
+    "type": "story",
+    "date": "2026-11-17T10:00:00-03:00",
+    "files": [
+      "s-20261117-1-post.jpg"
+    ],
+    "status": "published",
+    "media_id": "18107128751640446",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4032416408416620741",
+    "published_at": "2026-11-17T10:18:39-03:00"
+  },
+  {
+    "id": "16-prompts-pymes",
+    "type": "post",
+    "date": "2026-11-17T19:00:00-03:00",
+    "files": [
+      "16-prompts-pymes_01.jpg",
+      "16-prompts-pymes_02.jpg",
+      "16-prompts-pymes_03.jpg",
+      "16-prompts-pymes_04.jpg",
+      "16-prompts-pymes_05.jpg",
+      "16-prompts-pymes_06.jpg"
+    ],
+    "caption": "Prompts de IA para pymes: 10 para copiar y pegar hoy 🤖\n\nLe pedís a ChatGPT \"escribime un post\" y te devuelve algo que podría ser de cualquiera.\n\nEl truco: arrancá cada chat con 2 líneas. Qué vendés, a quién y con qué tono. Después pegá cualquiera de estos 10.\n\n✅ Ventas: seguimiento de presupuestos, objeciones y descripciones.\n✅ Clientes: preguntas frecuentes, reclamos y reseñas.\n✅ Gestión: ventas del mes, prioridades, procesos y contenido.\n\nSirven en ChatGPT, Claude o Gemini. Guardalo 🔖 para tenerlo a mano.\n\nSi querés adaptarlos a tu negocio, comentá PROMPTS y te escribo por DM 👇\n\n¿Cuál vas a probar primero? Respondé con el número.\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#promptsIA #chatgptparanegocios #IAparapymes #dueñosdenegocio #productividad",
+    "keyword": "PROMPTS",
+    "status": "published",
+    "media_id": "17902350249612635",
+    "permalink": "https://www.instagram.com/p/Df2_Q3RHcME/",
+    "published_at": "2026-11-17T19:19:47-03:00"
+  },
+  {
+    "id": "s-20261118-1-pregunta",
+    "type": "story",
+    "date": "2026-11-18T10:00:00-03:00",
+    "files": [
+      "s-20261118-1-pregunta.jpg"
+    ],
+    "status": "published",
+    "media_id": "17943977778385875",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4033138935967289941",
+    "published_at": "2026-11-18T10:14:12-03:00"
+  },
+  {
+    "id": "s-20261119-1-post",
+    "type": "story",
+    "date": "2026-11-19T10:00:00-03:00",
+    "files": [
+      "s-20261119-1-post.jpg"
+    ],
+    "status": "published",
+    "media_id": "18124377853822554",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4033861569533212170",
+    "published_at": "2026-11-19T10:09:57-03:00"
+  },
+  {
+    "id": "17-contratar-o-automatizar",
+    "type": "post",
+    "date": "2026-11-19T19:00:00-03:00",
+    "files": [
+      "17-contratar-o-automatizar_01.jpg",
+      "17-contratar-o-automatizar_02.jpg",
+      "17-contratar-o-automatizar_03.jpg",
+      "17-contratar-o-automatizar_04.jpg",
+      "17-contratar-o-automatizar_05.jpg",
+      "17-contratar-o-automatizar_06.jpg"
+    ],
+    "caption": "Automatizar tu negocio o contratar a alguien: 5 preguntas para decidir 🤔\n\nContratar para tapar un proceso roto es caro. La persona nueva hereda el desorden.\n\nAntes de decidir, respondé esto:\n\n1. ¿Se repite igual cada vez?\n2. ¿Necesita criterio o empatía?\n3. ¿Lo podés escribir paso a paso?\n4. ¿Cuántas veces pasa?\n5. ¿Qué pasa si sale mal?\n\nCasi siempre la respuesta es las dos cosas, en ese orden: primero automatizás lo repetitivo y después contratás para lo que necesita una persona.\n\nCada martes y jueves comparto cosas así. Seguime para no perderte la próxima.\n\nSi tenés una tarea que te hace dudar, comentá CONTRATAR y te escribo por DM 👇\n\n¿Vos qué estás por hacer: contratar o automatizar?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#automatizacion #IAparapymes #dueñosdenegocio #pymesargentinas #emprendedoresargentinos",
+    "keyword": "CONTRATAR",
+    "status": "published",
+    "notes": "Reemplazo educativo del tema 17 (historia personal De $0 a USD 1M): Facu no confirmó datos. El 17 original queda pendiente.",
+    "media_id": "18155566183542634",
+    "permalink": "https://www.instagram.com/p/Df8HwfAGZPq/",
+    "published_at": "2026-11-19T19:10:12-03:00"
+  },
+  {
+    "id": "s-20261120-1-diagnostico",
+    "type": "story",
+    "date": "2026-11-20T10:00:00-03:00",
+    "files": [
+      "s-20261120-1-diagnostico.jpg"
+    ],
+    "status": "published",
+    "media_id": "18149832139602503",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4034586074446661160",
+    "published_at": "2026-11-20T10:09:25-03:00"
+  },
+  {
+    "id": "s-20261123-1-tip",
+    "type": "story",
+    "date": "2026-11-23T10:00:00-03:00",
+    "files": [
+      "s-20261123-1-tip.jpg"
+    ],
+    "status": "published",
+    "media_id": "18067884062521053",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4036760490324592609",
+    "published_at": "2026-11-23T10:09:35-03:00"
+  },
+  {
+    "id": "s-20261124-1-post",
+    "type": "story",
+    "date": "2026-11-24T10:00:00-03:00",
+    "files": [
+      "s-20261124-1-post.jpg"
+    ],
+    "status": "published",
+    "media_id": "18251636734313694",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4037484969929591596",
+    "published_at": "2026-11-24T10:09:02-03:00"
+  },
+  {
+    "id": "18-mitos-ia-pymes",
+    "type": "post",
+    "date": "2026-11-24T19:00:00-03:00",
+    "files": [
+      "18-mitos-ia-pymes_01.jpg",
+      "18-mitos-ia-pymes_02.jpg",
+      "18-mitos-ia-pymes_03.jpg",
+      "18-mitos-ia-pymes_04.jpg",
+      "18-mitos-ia-pymes_05.jpg",
+      "18-mitos-ia-pymes_06.jpg"
+    ],
+    "caption": "IA para pymes: ¿verdadero o falso? 6 frases que escucho seguido 🤔\n\nRespondé antes de deslizar. Anotá V o F en cada una:\n\n1. La IA es solo para empresas grandes.\n2. Te va a reemplazar a vos o a tu equipo.\n3. Para usarla hay que saber programar.\n4. Lo que pegás en un chat puede quedar guardado.\n5. La IA nunca se equivoca.\n6. Automatizar un proceso desordenado lo arregla.\n\nLas respuestas están en el carrusel. Ojo con la 6: es la más cara.\n\nContame en los comentarios cuántas acertaste. Y si querés ver qué conviene automatizar en tu negocio, comentá MITOS y te escribo por DM 👇\n\n¿Cuál te sorprendió más?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#IAparapymes #inteligenciaartificial #automatizacion #pymesargentinas #dueñosdenegocio",
+    "keyword": "MITOS",
+    "status": "published",
+    "notes": "Tema 18 del calendario · cream · mecánica comentar",
+    "media_id": "17893365873620246",
+    "permalink": "https://www.instagram.com/p/DgJKNVjDbmW/",
+    "published_at": "2026-11-24T20:41:46-03:00"
+  },
+  {
+    "id": "s-20261125-1-pregunta",
+    "type": "story",
+    "date": "2026-11-25T10:00:00-03:00",
+    "files": [
+      "s-20261125-1-pregunta.jpg"
+    ],
+    "status": "published",
+    "media_id": "18454712893133566",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4038209996488508629",
+    "published_at": "2026-11-25T10:09:32-03:00"
+  },
+  {
+    "id": "s-20261126-1-post",
+    "type": "story",
+    "date": "2026-11-26T10:00:00-03:00",
+    "files": [
+      "s-20261126-1-post.jpg"
+    ],
+    "status": "published",
+    "media_id": "17919778881496681",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4038936798353777353",
+    "published_at": "2026-11-26T10:13:31-03:00"
+  },
+  {
+    "id": "19-herramientas-ia-gratis",
+    "type": "post",
+    "date": "2026-11-26T19:00:00-03:00",
+    "files": [
+      "19-herramientas-ia-gratis_01.jpg",
+      "19-herramientas-ia-gratis_02.jpg",
+      "19-herramientas-ia-gratis_03.jpg",
+      "19-herramientas-ia-gratis_04.jpg",
+      "19-herramientas-ia-gratis_05.jpg",
+      "19-herramientas-ia-gratis_06.jpg"
+    ],
+    "caption": "Herramientas de IA gratis para tu negocio: las 6 que usaría si arrancara hoy 🛠️\n\nNo hace falta pagar una app para empezar. Todas estas tienen versión gratuita:\n\n1. Un chat de IA (ChatGPT, Claude o Gemini)\n2. NotebookLM, para preguntarle a tus propios documentos\n3. Perplexity, para investigar con fuentes\n4. Canva, para placas y presentaciones\n5. Make o Zapier, para conectar tus apps\n6. WhatsApp Business, para respuestas rápidas y mensajes automáticos\n\nEl truco no es usarlas todas. Es elegir la tarea que más tiempo te roba y empezar por una.\n\nOjo: los planes gratis cambian seguido. Revisá los límites antes de armar algo importante.\n\nGuardalo 🔖 para cuando lo necesites. Y si no sabés por cuál empezar, comentá GRATIS y te escribo por DM 👇\n\n¿Cuál de las 6 ya usás?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#herramientasIA #IAparapymes #automatizacion #productividad #emprendedoresargentinos",
+    "keyword": "GRATIS",
+    "status": "published",
+    "notes": "Tema 19 del calendario · dark · mecánica guardar/compartir",
+    "media_id": "18155479459553695",
+    "permalink": "https://www.instagram.com/p/DgOJWAlmRbO/",
+    "published_at": "2026-11-26T19:10:23-03:00"
+  },
+  {
+    "id": "s-20261127-1-diagnostico",
+    "type": "story",
+    "date": "2026-11-27T10:00:00-03:00",
+    "files": [
+      "s-20261127-1-diagnostico.jpg"
+    ],
+    "status": "published",
+    "media_id": "18015887705766404",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4039662349133603965",
+    "published_at": "2026-11-27T10:15:04-03:00"
+  },
+  {
+    "id": "s-20261130-1-tip",
+    "type": "story",
+    "date": "2026-11-30T10:00:00-03:00",
+    "files": [
+      "s-20261130-1-tip.jpg"
+    ],
+    "status": "published",
+    "media_id": "18146952838609281",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4041833617085743557",
+    "published_at": "2026-11-30T10:08:59-03:00"
+  },
+  {
+    "id": "s-20261201-1-post",
+    "type": "story",
+    "date": "2026-12-01T10:00:00-03:00",
+    "files": [
+      "s-20261201-1-post.jpg"
+    ],
+    "status": "published",
+    "notes": "Historia de la mañana: el post 20 sale a las 19:00; si se publica antes, el CTA dice 'está en el perfil'. Mismo esquema que semanas anteriores.",
+    "media_id": "18159559261535271",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4042558749777336700",
+    "published_at": "2026-12-01T10:09:41-03:00"
+  },
+  {
+    "id": "20-frases-emprender",
+    "type": "post",
+    "date": "2026-12-01T19:00:00-03:00",
+    "files": [
+      "20-frases-emprender_01.jpg",
+      "20-frases-emprender_02.jpg",
+      "20-frases-emprender_03.jpg",
+      "20-frases-emprender_04.jpg",
+      "20-frases-emprender_05.jpg",
+      "20-frases-emprender_06.jpg"
+    ],
+    "caption": "Lecciones de emprender: 10 frases que me hubiera gustado escuchar antes 💡\n\nLa mayoría las aprende pagando caro. Vos las leés en un minuto.\n\n1. Si todo pasa por vos, tu negocio tiene un techo: tus horas.\n2. Lo que no medís, lo decidís a ojo.\n3. Facturar no es ganar. Mirá la caja.\n4. Automatizá antes de contratar.\n5. Probá rápido y escalá solo lo que funciona.\n6. Si no lo podés escribir paso a paso, no lo podés delegar.\n7. El cliente que espera una respuesta se enfría.\n8. La herramienta casi nunca es el problema. El proceso, casi siempre.\n9. Decir que no también es una estrategia.\n10. Tu tiempo es el recurso más caro del negocio.\n\nMandáselo a ese amigo que está por arrancar su negocio 🙌\n\nSi querés ver cuál aplicar primero en el tuyo, comentá FRASES y te escribo por DM 👇\n\n¿Cuál te pegó más? Respondé con el número.\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#emprendedoresargentinos #dueñosdenegocio #pymesargentinas #IAparapymes #mentalidademprendedora",
+    "keyword": "FRASES",
+    "status": "published",
+    "notes": "Tema 20 del calendario · cream · mecánica compartir · sin '15 años' en placas ni caption (dato no confirmado por Facu)",
+    "media_id": "18136176130744000",
+    "permalink": "https://www.instagram.com/p/DgbBTPFGbrs/",
+    "published_at": "2026-12-01T19:10:15-03:00"
+  },
+  {
+    "id": "s-20261202-1-pregunta",
+    "type": "story",
+    "date": "2026-12-02T10:00:00-03:00",
+    "files": [
+      "s-20261202-1-pregunta.jpg"
+    ],
+    "status": "published",
+    "media_id": "17996788911085707",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4043285186100627260",
+    "published_at": "2026-12-02T10:12:59-03:00"
+  },
+  {
+    "id": "s-20261203-1-post",
+    "type": "story",
+    "date": "2026-12-03T10:00:00-03:00",
+    "files": [
+      "s-20261203-1-post.jpg"
+    ],
+    "status": "published",
+    "media_id": "18349153879279732",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4044012678843282155",
+    "published_at": "2026-12-03T10:18:23-03:00"
+  },
+  {
+    "id": "21-errores-bot-whatsapp",
+    "type": "post",
+    "date": "2026-12-03T19:00:00-03:00",
+    "files": [
+      "21-errores-bot-whatsapp_01.jpg",
+      "21-errores-bot-whatsapp_02.jpg",
+      "21-errores-bot-whatsapp_03.jpg",
+      "21-errores-bot-whatsapp_04.jpg",
+      "21-errores-bot-whatsapp_05.jpg",
+      "21-errores-bot-whatsapp_06.jpg"
+    ],
+    "caption": "Bot de WhatsApp para tu negocio: 3 errores que espantan clientes 🤖\n\nPonés un bot para ahorrar tiempo… y terminás perdiendo ventas. No por la IA: por cómo está configurado.\n\n1. No dejar hablar con una persona. Que detecte cuándo derivar y te pase la charla con un resumen.\n2. Responder con datos viejos. Conectalo a tu catálogo o planilla real.\n3. Sonar a robot. Respuestas cortas, con tu tono, y una pregunta por vez.\n\nCada martes y jueves comparto cómo usar la IA en una pyme sin humo. Seguime para no perderte el próximo.\n\nSi querés que revisemos cómo responde el tuyo (o si te conviene uno), comentá BOT y te escribo por DM 👇\n\n¿Tenés bot en WhatsApp? Respondé sí o no.\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#whatsappbusiness #chatbot #atencionalcliente #IAparapymes #automatizacion",
+    "keyword": "BOT",
+    "status": "published",
+    "notes": "Reemplazo educativo del tema 21 (historia personal '3 errores que me costaron plata'): Facu no confirmó datos. Preguntas enviadas por push el 29/11.",
+    "media_id": "18135004924763840",
+    "permalink": "https://www.instagram.com/p/DggQu7jISEX/",
+    "published_at": "2026-12-03T20:01:20-03:00"
+  },
+  {
+    "id": "s-20261204-1-diagnostico",
+    "type": "story",
+    "date": "2026-12-04T10:00:00-03:00",
+    "files": [
+      "s-20261204-1-diagnostico.jpg"
+    ],
+    "status": "published",
+    "media_id": "17877827676639399",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4044733194033993013",
+    "published_at": "2026-12-04T10:09:56-03:00"
+  },
+  {
+    "id": "s-20261207-1-tip",
+    "type": "story",
+    "date": "2026-12-07T10:00:00-03:00",
+    "files": [
+      "s-20261207-1-tip.jpg"
+    ],
+    "status": "published",
+    "notes": "Tip de la semana: etiquetas de WhatsApp Business",
+    "media_id": "18111832919286292",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4046907318114254931",
+    "published_at": "2026-12-07T10:09:31-03:00"
+  },
+  {
+    "id": "s-20261208-1-post",
+    "type": "story",
+    "date": "2026-12-08T10:00:00-03:00",
+    "files": [
+      "s-20261208-1-post.jpg"
+    ],
+    "status": "approved",
+    "notes": "Historia de la mañana del post 22 (sale 19 h): el CTA dice 'Sale a las 19 h'."
+  },
+  {
+    "id": "22-checklist-automatizar",
+    "type": "post",
+    "date": "2026-12-08T19:00:00-03:00",
+    "files": [
+      "22-checklist-automatizar_01.jpg",
+      "22-checklist-automatizar_02.jpg",
+      "22-checklist-automatizar_03.jpg",
+      "22-checklist-automatizar_04.jpg",
+      "22-checklist-automatizar_05.jpg",
+      "22-checklist-automatizar_06.jpg",
+      "22-checklist-automatizar_07.jpg"
+    ],
+    "caption": "Automatizar mi negocio: ¿por dónde empiezo? Primero, este checklist ✅\n\nLa mayoría compra una herramienta de IA y después se da cuenta de que automatizó el desorden. Una máquina hace más rápido lo que ya hacés. Si el proceso está mal, falla más rápido.\n\nAntes de gastar, tildá estos 8 puntos:\n\n1. Tenés tareas que se repiten igual todas las semanas.\n2. Podés escribir el paso a paso de cada una.\n3. Sabés cuánto tiempo te lleva cada una.\n4. Precios y stock están en un solo lugar, al día.\n5. Las consultas quedan registradas, no solo en tu celular.\n6. Ya usás alguna herramienta digital.\n7. Sabés qué querés ganar: horas, ventas o menos errores.\n8. Alguien va a revisar lo que hace el sistema las primeras semanas.\n\n6 a 8: estás listo. 3 a 5: ordená primero. 0 a 2: todavía no compres herramientas.\n\nGuardalo 🔖 para cuando lo necesites. Y si querés ver por dónde arrancar con tu resultado, comentá CHECKLIST y te escribo por DM 👇\n\n¿Cuántos tildaste?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#automatizacion #IAparapymes #pymesargentinas #transformaciondigital #emprendedoresargentinos",
+    "keyword": "CHECKLIST",
+    "status": "approved",
+    "notes": "Tema 22 del calendario · cream · mecánica guardar · portada sorpresa, cierre calmo"
+  },
+  {
+    "id": "s-20261209-1-pregunta",
+    "type": "story",
+    "date": "2026-12-09T10:00:00-03:00",
+    "files": [
+      "s-20261209-1-pregunta.jpg"
+    ],
+    "status": "approved",
+    "notes": "Pregunta para DM: qué número del negocio no sabés (prepara el post 23)"
+  },
+  {
+    "id": "s-20261210-1-post",
+    "type": "story",
+    "date": "2026-12-10T10:00:00-03:00",
+    "files": [
+      "s-20261210-1-post.jpg"
+    ],
+    "status": "approved",
+    "notes": "Historia de la mañana del post 23 (sale 19 h)."
+  },
+  {
+    "id": "23-numeros-cada-manana",
+    "type": "post",
+    "date": "2026-12-10T19:00:00-03:00",
+    "files": [
+      "23-numeros-cada-manana_01.jpg",
+      "23-numeros-cada-manana_02.jpg",
+      "23-numeros-cada-manana_03.jpg",
+      "23-numeros-cada-manana_04.jpg",
+      "23-numeros-cada-manana_05.jpg",
+      "23-numeros-cada-manana_06.jpg"
+    ],
+    "caption": "Indicadores para tu negocio: los 5 números que miraría cada mañana 📊\n\nLa mayoría mira la facturación y nada más. Pero la facturación avisa tarde: cuando baja, el problema empezó hace semanas.\n\nEstos 5 avisan antes:\n\n1. Ventas de ayer vs. el mismo día de la semana pasada (contra ayer engaña: un lunes no es un sábado).\n2. Consultas sin responder y cuánto llevan esperando.\n3. Cobros pendientes: lo vendido que todavía no entró.\n4. Gasto en anuncios vs. lo que vendieron esos anuncios.\n5. Productos por quedarse sin stock.\n\nCinco números, cinco minutos, con el café. El truco es no abrir 5 sistemas: que un tablero o un mensaje automático te los junte y te avise solo cuando algo se sale de lo normal.\n\nCada martes y jueves comparto cómo usar la IA en una pyme sin humo. Seguime para no perderte el próximo.\n\nGuardalo 🔖 y si querés tener el tuyo sin planillas, comentá TABLERO y te escribo por DM 👇\n\n¿Cuál de los 5 no sabés hoy?\n\n📅 Reservá tu diagnóstico en sumaia.byfacuiscaro.pro (link en la bio)\n\n#indicadores #tablerodecontrol #IAparapymes #gestiondenegocios #automatizacion",
+    "keyword": "TABLERO",
+    "status": "approved",
+    "notes": "Reemplazo educativo del tema 23 (Caso TodoTrail: tablero horario): Facu no confirmó datos. Preguntas enviadas por push el 6/12. El caso queda como 23b a reubicar · dark · guardar/seguir"
+  },
+  {
+    "id": "s-20261211-1-diagnostico",
+    "type": "story",
+    "date": "2026-12-11T10:00:00-03:00",
+    "files": [
+      "s-20261211-1-diagnostico.jpg"
+    ],
+    "status": "approved",
+    "notes": "CTA diagnóstico · enero con plan"
+  }
 ]
