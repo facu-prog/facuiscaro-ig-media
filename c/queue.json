@@ -686,8 +686,11 @@
     "files": [
       "s-20261208-1-post.jpg"
     ],
-    "status": "approved",
-    "notes": "Historia de la mañana del post 22 (sale 19 h): el CTA dice 'Sale a las 19 h'."
+    "status": "published",
+    "notes": "Historia de la mañana del post 22 (sale 19 h): el CTA dice 'Sale a las 19 h'.",
+    "media_id": "17880066057636339",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4047694458036444477",
+    "published_at": "2026-12-08T12:13:26-03:00"
   },
   {
     "id": "22-checklist-automatizar",
