@@ -733,8 +733,11 @@
     "files": [
       "s-20261210-1-post.jpg"
     ],
-    "status": "approved",
-    "notes": "Historia de la mañana del post 23 (sale 19 h)."
+    "status": "published",
+    "notes": "Historia de la mañana del post 23 (sale 19 h).",
+    "media_id": "18099441269440788",
+    "permalink": "https://www.instagram.com/stories/sumamasia/4049081997612596917",
+    "published_at": "2026-12-10T10:10:17-03:00"
   },
   {
     "id": "23-numeros-cada-manana",
